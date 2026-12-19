@@ -1,4 +1,4 @@
-# bedrocktool
+ded# bedrocktool
 
 A Minecraft Bedrock proxy that sits between your game and a server and saves
 what it sees: worlds (with entities, players, maps and menus), skins and
